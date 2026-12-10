@@ -424,6 +424,220 @@ export const DEFAULT_EXERCISE_BANK: BankExercise[] = [
   seed('Aductores en mariposa', ['estiramiento'], ['lower'], 'movilidad', { modality: 'tiempo', difficulty: 'Básico' }),
   seed('Pantorrilla', ['estiramiento'], ['lower'], 'movilidad', { modality: 'tiempo', difficulty: 'Básico' }),
   seed('Reverendos', ['estiramiento'], ['full'], 'movilidad', { modality: 'tiempo', difficulty: 'Básico' }),
+
+  // Ampliación del catálogo (referencia: exercises-dataset, nombres y notas propios)
+  // Calentamiento
+  seed('Círculos de tobillos y muñecas', ['calentamiento'], ['full'], 'movilidad', {
+    modality: 'tiempo',
+    difficulty: 'Básico',
+    notes: 'Movilidad articular, 30 s por lado.',
+  }),
+  seed('Sentadilla + alcance arriba con giro', ['calentamiento'], ['full'], 'sentadilla', {
+    difficulty: 'Básico',
+    notes: 'Girar el tronco al subir, brazos largos.',
+  }),
+  seed('Puente de glúteo con marcha', ['calentamiento'], ['lower'], 'bisagra', {
+    difficulty: 'Básico',
+    notes: 'Cadera alta y quieta mientras alterna pies.',
+  }),
+  seed('Dead bug', ['calentamiento'], ['core'], 'core', {
+    difficulty: 'Básico',
+    notes: 'Espalda baja pegada al piso. Fácil: solo piernas.',
+  }),
+  seed('Lagartija escapular', ['calentamiento'], ['upper'], 'empuje', {
+    difficulty: 'Básico',
+    notes: 'Brazos rectos, solo juntar y separar escápulas. Fácil: rodillas apoyadas.',
+  }),
+  seed('Y con liga', ['calentamiento'], ['upper'], 'hombro', {
+    equipment: BAND,
+    difficulty: 'Básico',
+    notes: 'Brazos en "Y", sin subir hombros.',
+  }),
+  seed('Desplante con giro de tronco', ['calentamiento'], ['lower'], 'desplante', {
+    difficulty: 'Básico',
+    notes: 'Girar hacia la pierna de adelante.',
+  }),
+  seed('Paso atrás + alcance arriba', ['calentamiento'], ['full'], 'desplante', {
+    difficulty: 'Básico',
+    notes: 'Estirar todo el cuerpo al dar el paso.',
+  }),
+  seed('El mejor estiramiento del mundo', ['calentamiento'], ['full'], 'movilidad', {
+    difficulty: 'Básico',
+    notes: 'Desplante + codo al piso + giro abriendo el brazo.',
+  }),
+  seed('Abducción sentada con mini band', ['calentamiento'], ['lower'], 'bisagra', {
+    equipment: MINI_BAND,
+    difficulty: 'Básico',
+    notes: 'Abrir rodillas contra la liga, 2 s arriba.',
+  }),
+
+  // Fuerza
+  seed('Sentadilla cruzada (curtsy)', ['fuerza'], ['lower'], 'desplante', {
+    notes: 'Rodilla de atrás hacia el piso, pecho arriba. Mancuernas opcionales.',
+  }),
+  seed('Split squat con mancuernas', ['fuerza'], ['lower'], 'desplante', {
+    equipment: DB,
+    notes: 'Bajar recto, rodilla de adelante sobre el tobillo.',
+  }),
+  seed('Peso muerto a una pierna', ['fuerza'], ['lower'], 'bisagra', {
+    equipment: DB,
+    difficulty: 'Avanzado',
+    notes: 'Cadera cuadrada. Fácil: punta del pie de atrás apoyada.',
+  }),
+  seed('Puente de glúteo con mancuerna', ['fuerza'], ['lower'], 'bisagra', {
+    equipment: DB,
+    difficulty: 'Básico',
+    notes: 'Mancuerna en la cadera, apretar 2 s arriba.',
+  }),
+  seed('Pull through con liga', ['fuerza'], ['lower'], 'bisagra', {
+    equipment: BAND,
+    notes: 'Bisagra de cadera, empujar con glúteo.',
+  }),
+  seed('Sentadilla + remo con liga', ['fuerza'], ['full'], 'sentadilla', {
+    equipment: BAND,
+    combo: true,
+    notes: 'Remar al subir.',
+  }),
+  seed('Sentadilla + curl', ['fuerza'], ['full'], 'sentadilla', {
+    equipment: DB,
+    combo: true,
+    notes: 'Curl arriba, sin balancear.',
+  }),
+  seed('Desplante + curl', ['fuerza'], ['full'], 'desplante', {
+    equipment: DB,
+    combo: true,
+    notes: 'Curl con la rodilla abajo.',
+  }),
+  seed('Vuelo posterior inclinado', ['fuerza'], ['upper'], 'jalón', {
+    equipment: [['Mancuernas ligeras']],
+    notes: 'Espalda plana, abrir con codos suaves.',
+  }),
+  seed('Remo al mentón', ['fuerza'], ['upper'], 'hombro', {
+    equipment: DB,
+    notes: 'Codos hasta la altura del hombro, no más arriba.',
+  }),
+  seed('Press de hombro con liga', ['fuerza'], ['upper'], 'hombro', {
+    equipment: BAND,
+    difficulty: 'Básico',
+    notes: 'Pisar la liga, core firme.',
+  }),
+  seed('Lagartija cerrada', ['fuerza'], ['upper'], 'brazos', {
+    notes: 'Codos pegados al cuerpo. Fácil: rodillas apoyadas.',
+  }),
+  seed('Lagartija + plancha lateral', ['fuerza'], ['upper', 'core'], 'empuje', {
+    difficulty: 'Avanzado',
+    notes: 'Girar a plancha lateral después de cada lagartija. Fácil: rodillas apoyadas.',
+  }),
+  seed('Caminata con mancuerna arriba', ['fuerza'], ['upper', 'core'], 'hombro', {
+    equipment: DB,
+    modality: 'tiempo',
+    notes: 'Brazo bloqueado, costillas abajo. Cambiar de brazo a la mitad.',
+  }),
+  seed('Plancha lateral + vuelo posterior', ['fuerza'], ['upper', 'core'], 'core', {
+    equipment: [['Mancuernas ligeras']],
+    difficulty: 'Avanzado',
+    notes: 'Cadera alta, subir la mancuerna lento.',
+  }),
+
+  // Cardio
+  seed('Saltos de estrella', ['cardio'], ['full'], 'cardio', {
+    notes: 'Fácil: abrir brazos y pierna sin salto.',
+  }),
+  seed('Paso de esquiador', ['cardio'], ['lower'], 'cardio', {
+    modality: 'tiempo',
+    notes: 'Saltos laterales cortos con pies juntos.',
+  }),
+  seed('Tijeras', ['cardio'], ['lower'], 'cardio', {
+    modality: 'tiempo',
+    notes: 'Alternar piernas adelante y atrás saltando. Fácil: sin salto.',
+  }),
+  seed('Burpee con jumping jack', ['cardio'], ['full'], 'cardio', {
+    difficulty: 'Avanzado',
+    notes: 'Fácil: sin salto, paso atrás.',
+  }),
+  seed('Pies rápidos', ['cardio'], ['lower'], 'cardio', {
+    modality: 'tiempo',
+    difficulty: 'Básico',
+    notes: 'Pasos cortos en punta, lo más rápido posible.',
+  }),
+  seed('Mountain climber cruzado', ['cardio'], ['full', 'core'], 'cardio', {
+    modality: 'tiempo',
+    notes: 'Rodilla al codo contrario.',
+  }),
+  seed('Burpee con mancuernas', ['cardio'], ['full'], 'cardio', {
+    equipment: [['Mancuernas ligeras']],
+    difficulty: 'Avanzado',
+    notes: 'Manos en las mancuernas, sin lagartija.',
+  }),
+  seed('Paso adelante-atrás', ['cardio'], ['lower'], 'cardio', {
+    modality: 'tiempo',
+    difficulty: 'Básico',
+    notes: 'Rápido, como saltar una línea.',
+  }),
+  seed('Jab + gancho', ['cardio'], ['upper'], 'cardio', {
+    modality: 'tiempo',
+    difficulty: 'Básico',
+    notes: 'Girar el pie de atrás en el gancho.',
+  }),
+
+  // Core
+  seed('Toques de talón', ['fuerza', 'cardio'], ['core'], 'core', {
+    difficulty: 'Básico',
+    notes: 'Hombros despegados, tocar talón alternando.',
+  }),
+  seed('Crunch inverso', ['fuerza', 'cardio'], ['core'], 'core', { notes: 'Subir la cadera sin impulso.' }),
+  seed('Patadas de tijera', ['fuerza', 'cardio'], ['core'], 'core', {
+    modality: 'tiempo',
+    notes: 'Espalda baja al piso. Fácil: piernas más altas.',
+  }),
+  seed('V-sit isométrico', ['fuerza', 'cardio'], ['core'], 'core', {
+    modality: 'tiempo',
+    difficulty: 'Avanzado',
+    notes: 'Fácil: rodillas dobladas.',
+  }),
+  seed('Plancha con giro de cadera', ['fuerza', 'cardio'], ['core'], 'core', {
+    notes: 'Llevar la cadera al piso alternando lados.',
+  }),
+  seed('Plancha lateral con elevación de pierna', ['fuerza', 'cardio'], ['core'], 'core', {
+    difficulty: 'Avanzado',
+    notes: 'Fácil: rodilla de abajo apoyada.',
+  }),
+  seed('Pallof press con liga', ['fuerza', 'cardio'], ['core'], 'core', {
+    equipment: BAND,
+    notes: 'No dejar que la liga gire el tronco.',
+  }),
+
+  // Estiramiento
+  seed('Cuello lateral', ['estiramiento'], ['upper'], 'movilidad', {
+    modality: 'tiempo',
+    difficulty: 'Básico',
+    notes: 'Oreja al hombro, sin forzar.',
+  }),
+  seed('Dorsal de rodillas', ['estiramiento'], ['upper'], 'movilidad', {
+    modality: 'tiempo',
+    difficulty: 'Básico',
+    notes: 'Manos lejos al frente, cadera atrás.',
+  }),
+  seed('Lateral de pie', ['estiramiento'], ['core'], 'movilidad', {
+    modality: 'tiempo',
+    difficulty: 'Básico',
+    notes: 'Brazo arriba, inclinar al lado contrario.',
+  }),
+  seed('Torsión de columna acostado', ['estiramiento'], ['core'], 'movilidad', {
+    modality: 'tiempo',
+    difficulty: 'Básico',
+    notes: 'Rodillas a un lado, mirada al otro.',
+  }),
+  seed('Apertura sentada (piernas abiertas)', ['estiramiento'], ['lower'], 'movilidad', {
+    modality: 'tiempo',
+    difficulty: 'Básico',
+    notes: 'Bajar el pecho al frente con la espalda larga.',
+  }),
+  seed('Rana con balanceo', ['estiramiento'], ['lower'], 'movilidad', {
+    modality: 'tiempo',
+    difficulty: 'Básico',
+    notes: 'Rodillas abiertas, mecer la cadera atrás y adelante.',
+  }),
 ];
 
 export const createBankExerciseId = slug;
